@@ -69,6 +69,10 @@ python examples/credshield_client.py              # simulates CredShield reporti
 `POST /v1/sightings` with `{"source": "...", "text": "..."}` and a bearer token. Forged or random
 keys return `{"hits": []}`.
 
+CredShield's web app calls this connector from its **AI agent canary** tab
+([source](https://github.com/BolajiEdu/credshield/blob/main/api/agent-canary.js)): paste a dump or a log,
+and it shows the agent, the session and the input that caused the leak.
+
 ## Sample run (simulated agent)
 
 ```
